@@ -51,7 +51,7 @@
     "jest": "^30.0.0",
     "jest-environment-jsdom": "^30.0.0",
     "jest-util": "^30.3.0",
-    "npm": "^11.0.0",
+    "npm": "^12.2.3",
     "sass": "^1.32.8",
     "sass-loader": "^16.0.0",
     "start-server-and-test": "^2.0.0",
