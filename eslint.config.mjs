@@ -3,7 +3,6 @@ import { defineConfig } from "eslint/config";
 import path from 'path';
 import { fileURLToPath } from 'url';
 import eslintPluginCypress from 'eslint-plugin-cypress';
-import eslintPluginReact from 'eslint-plugin-react';
 import typescriptEslintPlugin from '@typescript-eslint/eslint-plugin';
 import typescriptEslintParser from '@typescript-eslint/parser';
 
@@ -34,7 +33,6 @@ export default defineConfig( [
         },
         plugins: {
             cypress: eslintPluginCypress,
-            react: eslintPluginReact,
         },
         rules: {
             indent: ['error', 4],
@@ -48,11 +46,6 @@ export default defineConfig( [
             'no-trailing-spaces': ['error'],
             'key-spacing': ['error', { beforeColon: false }],
             'func-call-spacing': ['error', 'never'],
-        },
-        settings: {
-            react: {
-                version: 'detect',
-            },
         },
     },
     {
