@@ -61,7 +61,7 @@
     "typescript": "^6.0.2",
     "webpack": "^5.52.0",
     "webpack-cli": "^7.3.3",
-    "webpack-dev-server": "^5.0.0"
+    "webpack-dev-server": "^6.4.1"
   },
   "dependencies": {
     "@sentry/browser": "^11.28.0",
