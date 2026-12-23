@@ -39,7 +39,7 @@ watch-test: $(JS_SENTINAL) $(DATA_SENTINAL)
 snapshot: $(JS_SENTINAL) $(DATA_SENTINAL)
 	npm run test:snapshot
 
-deploy-stage: $(JS_SENTINAL $(DATA_SENTINAL)) 
+deploy-stage: $(JS_SENTINAL) $(DATA_SENTINAL)
 	$(DIST_CLEAN) && \
 	npm run build:prod && \
 	$(INTERMEDIATE_STEPS) && \
